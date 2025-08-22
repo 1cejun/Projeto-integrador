@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.text-section {
+  width: 30%;
+  padding: 60px 40px;
+  background-color: #f8f8f8;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid #ccc;
+}
+
+.text-section h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.text-section p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.logo-section {
+  width: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.logo-section img {
+  max-width: 80%;
+  height: auto;
+  display: block;
+}
+
+.image-section {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.image-section img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo-section{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+

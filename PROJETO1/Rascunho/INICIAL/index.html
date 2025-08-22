@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Estilos - Solfiet</title>
+  <link rel="stylesheet" href="inicial.css" />
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="/PROJETO1/Rascunho/IMAGES/LOGO.png" alt="Logo Solfiet" />
+      <a href="/PROJETO1/Rascunho/INICIAL/index.html" style="text-decoration: none; color: inherit;">
+        <span>SOLFIE<span style="letter-spacing: -1px;">T</span></span>
+      </a>
+      
+    </div>
+    <nav>
+      <button onclick="window.location.href='/PROJETO1/Rascunho/banco/contato.html'" class="ctt">
+        Contato
+      </button>
+      <a href="/PROJETO1/Rascunho/SOBRE/sobre.html">Sobre nós</a>
+      
+    </nav>
+  </header>
+  <main>
+    <h1>Qual estilo você gostaria de conhecer?</h1>
+
+    <div class="estilos">
+      <button onclick="mostrarEstilo('streetwear')">Streetwear</button>
+      <button onclick="mostrarEstilo('esportivo')">Esportivo</button>
+      <button onclick="mostrarEstilo('social')">Social</button>
+      <button onclick="mostrarEstilo('casual')">Casual</button>
+    </div>
+
+    <div class="conteudo" id="conteudo" style="display: none;">
+      <div class="centro">
+        <div class="foto zoom-container">
+          <img id="zoom-image" src="/PROJETO1/Rascunho/IMAGES/polo2.jpg" alt="Imagem do estilo">
+        </div>
+        <div class="descricao-bloco">
+          <div class="descricao" id="descricao-esquerda"></div>
+          <div class="marca" id="marca">Marca:</div>
+          <div class="descricao" id="descricao-direita"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Solfiet. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="/PROJETO1/Rascunho/banco/contato.html">Contato</a>
+      <a href="">Política de Privacidade</a>
+    </div>
+  </footer>
+
+  <script src="/PROJETO1/Rascunho/INICIAL/escript.js"></script>
+  <script>
+    Zoom();
+  </script>
+</body>
+
+</html>
